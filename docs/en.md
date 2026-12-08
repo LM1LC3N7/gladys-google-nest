@@ -160,3 +160,5 @@ the instance option, through your own address only; that code is useless
 without your client secret. With the local connection, the code goes from
 Google's page to Gladys by your own copy and paste, and no third party sees
 it.
+
+Google Nest and its logo are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

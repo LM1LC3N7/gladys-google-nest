@@ -170,3 +170,5 @@ ou, avec l'option « instance », par votre seule adresse ; ce code est
 inutilisable sans votre code secret. Avec la connexion locale, le code passe
 de la page de Google à Gladys par votre propre copier-coller, et aucun tiers
 ne le voit.
+
+Google Nest et son logo sont des marques de Google LLC. Cette intégration est non officielle, sans lien avec Google LLC ni approuvée par Google LLC.

@@ -32,3 +32,7 @@
 - Gladys Plus webhook as an alternative to the Pub/Sub pull.
 - A "doorbell" dashboard widget (last picture, last ring), like Ring's.
 - Thermostat schedule: expose the Nest eco temperatures as presets.
+
+## Decisions
+
+- 2026-12-08 — Logo: forbidden; Google's brand terms https://partnermarketinghub.withgoogle.com/brands/google/trademarks-and-terms/terms-and-conditions/ (redirect of about.google/brand-resource-center/) require approval of a Google permission request before any use of the Google Brand Features, and require a trademark notice 'of Google LLC' (holder read there); no logo placed, notice kept.
