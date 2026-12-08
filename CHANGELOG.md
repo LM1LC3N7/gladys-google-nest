@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Google Nest (unofficial, not affiliated)
@@ -80,7 +82,8 @@ the notes of the version's GitHub Release.
 - Scene action "take a Nest snapshot", "Test the connection" button, and
   configurable refresh, snapshot and fan run time.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-google-nest/compare/v1.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-google-nest/compare/v1.1.4...HEAD
+[1.1.4]: https://github.com/LM1LC3N7/gladys-google-nest/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/LM1LC3N7/gladys-google-nest/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/LM1LC3N7/gladys-google-nest/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/LM1LC3N7/gladys-google-nest/compare/v1.1.0...v1.1.1
